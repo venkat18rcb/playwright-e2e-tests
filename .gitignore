@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env
+test-examples/
+example.*
+debug/
+logs/
+allure-results
+*.log
+week1
+tsconfig.json

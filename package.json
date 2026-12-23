@@ -12,7 +12,11 @@
   "author": "Cope automation",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "demo":"npx playwright test tests/demo/mytest.spec.ts --headed",
+    "demo_chromium":"npx playwright test tests/demo/mytest.spec.ts --project=chromium",
+    "login_functionality":"npx playwright test tests/functional/logintest.spec.ts --project=chromium"
+  },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12"
